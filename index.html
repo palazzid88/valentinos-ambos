@@ -3,238 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uniformes Médicos Profesionales</title>
+  <title>Valentino's Ambos</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-image: url('/img/background.jpg'); /* tu imagen */
+      background-attachment: fixed;  /* parallax effect */
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    /* Capa oscura para difuminar y dar contraste al texto */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 25, 47, 0.6); /* azul/verde oscuro translúcido */
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+  </style>
 </head>
-<body class="font-sans text-gray-800">
+<body class="text-white relative">
 
-  <!-- Hero / Cabecera -->
-  <section class="relative bg-gradient-to-r from-blue-500 to-green-500 text-white">
-    <div class="container mx-auto px-6 py-20 flex flex-col md:flex-row items-center justify-between">
-      <div class="md:w-1/2">
-        <h1 class="text-4xl md:text-5xl font-bold mb-4">Ropa médica cómoda y profesional</h1>
-        <p class="mb-6 text-lg md:text-xl">Diseño ergonómico, duradero y fácil de lavar para tu día a día</p>
-        <a href="#contacto" class="inline-block bg-white text-blue-600 font-semibold px-6 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300">Consultar catálogo</a>
-      </div>
-      <div class="">
-        <img src="./img/Diseño sin título (6).png" alt="Uniforme médico" class="mt-10 md:mb-0 w-full max-w-md">
-      </div>
-    </div>
-  </section>
+  <div class="overlay"></div>
+<!-- HERO -->
+<section class="relative max-w-7xl mx-auto px-6 py-24 flex flex-col items-center text-center">
+  
+  <!-- LOGO -->
+  <img src="./img/logo.png" alt="Logo Valentino's Ambos" class="w-32 h-32 rounded-full shadow-lg mb-6">
 
-  <!-- Beneficios / Diferenciadores -->
-  <section class="bg-gray-80 py-16">
-    <div class="container mx-auto px-6 text-center">
-      <h2 class="text-3xl font-semibold mb-10">Por qué elegirnos</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="p-6 border rounded-xl hover:shadow-lg transition-shadow duration-300">
-          <svg class="w-12 h-12 mx-auto mb-4 text-blue-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"></path></svg>
-          <h3 class="text-xl font-bold mb-2">Comodidad durante largas jornadas</h3>
-          <p>Uniformes diseñados para moverte con libertad y confort todo el día.</p>
-        </div>
-        <div class="p-6 border rounded-xl hover:shadow-lg transition-shadow duration-300">
-          <svg class="w-12 h-12 mx-auto mb-4 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path></svg>
-          <h3 class="text-xl font-bold mb-2">Materiales duraderos y fáciles de lavar</h3>
-          <p>Te acompañan día tras día manteniendo su forma y color.</p>
-        </div>
-        <div class="p-6 border rounded-xl hover:shadow-lg transition-shadow duration-300">
-          <svg class="w-12 h-12 mx-auto mb-4 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-          <h3 class="text-xl font-bold mb-2">Variedad de talles y colores</h3>
-          <p>Encuentra el uniforme que se adapta a tus necesidades y estilo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">Uniformes Profesionales al por Mayor</h1>
+  
+  <p class="text-lg mb-8">Personalizamos tus uniformes con logo bordado, estilo e identidad corporativa. Envíos a todo el país.</p>
 
-  <!-- Productos destacados -->
-  <section class="bg-gray-50 py-16">
-    <div class="container mx-auto px-6 text-center">
-      <h2 class="text-3xl font-semibold mb-10">Nuestros productos</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
-          <img src="https://images.unsplash.com/photo-1588776814546-9c8ad3c26482?auto=format&fit=crop&w=400&q=80" alt="Producto 1" class="rounded-lg mb-4">
-          <h3 class="text-xl font-bold mb-2">Scrub Classic Azul</h3>
-          <p class="mb-4">Cómodo, transpirable y profesional.</p>
-          <a href="#contacto" class="inline-block bg-gradient-to-r from-blue-500 to-green-500 text-white font-semibold px-4 py-2 rounded-full hover:opacity-90 transition-opacity duration-300">Consultar stock</a>
-        </div>
-        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
-          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=400&q=80" alt="Producto 2" class="rounded-lg mb-4">
-          <h3 class="text-xl font-bold mb-2">Pantalón Médico Verde</h3>
-          <p class="mb-4">Flexibilidad y comodidad todo el día.</p>
-          <a href="#contacto" class="inline-block bg-gradient-to-r from-blue-500 to-green-500 text-white font-semibold px-4 py-2 rounded-full hover:opacity-90 transition-opacity duration-300">Consultar stock</a>
-        </div>
-        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
-          <img src="https://images.unsplash.com/photo-1611599536195-73e026a4ed53?auto=format&fit=crop&w=400&q=80" alt="Producto 3" class="rounded-lg mb-4">
-          <h3 class="text-xl font-bold mb-2">Chaqueta Profesional Blanca</h3>
-          <p class="mb-4">Elegante y resistente para tu jornada laboral.</p>
-          <a href="#contacto" class="inline-block bg-gradient-to-r from-blue-500 to-green-500 text-white font-semibold px-4 py-2 rounded-full hover:opacity-90 transition-opacity duration-300">Consultar stock</a>
-        </div>
+  <div class="flex flex-col sm:flex-row gap-4">
+    <a href="#formulario" class="bg-white text-teal-800 font-semibold px-6 py-3 rounded-2xl shadow-lg hover:bg-gray-100 transition">Solicitar Presupuesto</a>
+    <a href="https://wa.me/XXXXXXXXXX" class="bg-emerald-600 px-6 py-3 rounded-2xl shadow-lg hover:bg-emerald-500 transition">WhatsApp Directo</a>
+  </div>
+
+</section>
+
+
+  <!-- BENEFICIOS -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">¿Por qué elegirnos?</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-semibold mb-2">Imagen Corporativa</h3>
+        <p>Uniformes que refuerzan la identidad de tu empresa.</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-semibold mb-2">Logo Bordado</h3>
+        <p>Convierte a tu equipo en embajadores de tu marca.</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-semibold mb-2">Funcionalidad</h3>
+        <p>Telas cómodas y resistentes según cada rubro.</p>
+      </div>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-semibold mb-2">Precios Competitivos</h3>
+        <p>Venta al por mayor con envíos a todo el país.</p>
       </div>
     </div>
   </section>
 
-  <section class="py-16 bg-white">
-  <div class="max-w-6xl mx-auto px-6 text-center">
-    <!-- Título -->
-    <h2 class="text-3xl font-bold text-gray-800 mb-12">Confianza y Resultados</h2>
-
-    <!-- Contadores -->
+  <!-- SECTORES -->
+  <section class="max-w-7xl mx-auto px-6 py-20 text-center">
+    <h2 class="text-3xl font-bold mb-12">Uniformes según tu rubro</h2>
     <div class="grid md:grid-cols-3 gap-8">
-      <div>
-        <h3 class="text-5xl font-extrabold text-[var(--color-primary)]" data-target="1200">0</h3>
-        <p class="mt-2 text-gray-600">Clientes satisfechos</p>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-bold mb-2">Estética</h3>
+        <p>Uniformes elegantes y modernos para salones y spas.</p>
       </div>
-      <div>
-        <h3 class="text-5xl font-extrabold text-[var(--color-primary)]" data-target="850">0</h3>
-        <p class="mt-2 text-gray-600">Prendas vendidas</p>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-bold mb-2">Hospitalario</h3>
+        <p>Indumentaria funcional y cómoda para clínicas y hospitales.</p>
       </div>
-      <div>
-        <h3 class="text-5xl font-extrabold text-[var(--color-primary)]" data-target="98">0%</h3>
-        <p class="mt-2 text-gray-600">Nivel de satisfacción</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Satisfacción garantizada -->
-<section class="py-16 bg-[var(--page-bg)]">
-  <div class="max-w-4xl mx-auto px-6 text-center">
-    <div class="bg-white p-8 rounded-2xl shadow-lg">
-      <h2 class="text-3xl font-bold text-gray-800 mb-4">Satisfacción Garantizada</h2>
-      <p class="text-gray-600 mb-6">
-        Diseñamos cada prenda con la convicción de que acompañará tu práctica y tu día a día 
-        con comodidad y confianza. Si no quedas conforme, buscamos soluciones.
-      </p>
-      <span class="inline-block bg-[var(--color-secondary)] text-white px-6 py-3 rounded-full font-semibold">
-        Garantía de confianza
-      </span>
-    </div>
-  </div>
-</section>
-
-<!-- Tipo de tela -->
-<section class="py-16 bg-blue-50">
-  <div class="max-w-5xl mx-auto px-6 md:flex items-center gap-12">
-    <div class="md:w-1/2">
-      <img src="https://via.placeholder.com/500x400" alt="Tela de alta calidad" class="rounded-2xl shadow-lg">
-    </div>
-    <div class="md:w-1/2 mt-8 md:mt-0">
-      <h2 class="text-3xl font-bold text-gray-800 mb-4">Calidad en Cada Detalle</h2>
-      <p class="text-gray-600 mb-4">
-        Nuestras prendas están confeccionadas con telas seleccionadas que garantizan:
-      </p>
-      <ul class="list-disc list-inside text-gray-700 space-y-2">
-        <li>Transpirabilidad y frescura</li>
-        <li>Elasticidad para mayor comodidad</li>
-        <li>Durabilidad en cada lavado</li>
-        <li>Suavidad en contacto con la piel</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- Profesionales orientados -->
-<section class="py-16 bg-gray-50">
-  <div class="max-w-5xl mx-auto px-6 text-center">
-    <h2 class="text-3xl font-bold text-gray-800 mb-6">Pensado para Profesionales</h2>
-    <p class="text-gray-600 mb-8">Nuestra ropa está diseñada para acompañar tu profesión con estilo y comodidad:</p>
-    <ul class="list-none space-y-4 text-lg font-medium text-gray-700">
-      <li>✅ Profesores de Pilates</li>
-      <li>✅ Instructores de Yoga</li>
-      <li>✅ Entrenadores de Fitness</li>
-      <li>✅ Profesionales de Wellness</li>
-    </ul>
-  </div>
-</section>
-
-<!-- Script para contadores -->
-<script>
-  const counters = document.querySelectorAll('[data-target]');
-
-  const startCounting = (counter) => {
-    const target = +counter.getAttribute('data-target');
-    const hasPercent = counter.innerText.includes('%');
-    const increment = target / 200; // velocidad
-
-    const updateCount = () => {
-      const count = +counter.innerText.replace('%', '');
-      if (count < target) {
-        counter.innerText = Math.ceil(count + increment) + (hasPercent ? '%' : '');
-        setTimeout(updateCount, 15);
-      } else {
-        counter.innerText = target + (hasPercent ? '%' : '');
-      }
-    };
-
-    updateCount();
-  };
-
-  // Intersection Observer: activa al hacer scroll
-  const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const counter = entry.target;
-        if (!counter.classList.contains('counted')) {
-          counter.classList.add('counted');
-          startCounting(counter);
-        }
-        observer.unobserve(counter); // se ejecuta solo una vez
-      }
-    });
-  }, { threshold: 0.5 }); // 50% visible
-
-  counters.forEach(counter => {
-    observer.observe(counter);
-  });
-</script>
-
-
-
-  <!-- Testimonios -->
-  <section class="bg-white py-16">
-    <div class="container mx-auto px-6 text-center">
-      <h2 class="text-3xl font-semibold mb-10">Testimonios</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="p-6 border rounded-xl shadow-sm">
-          <p class="mb-4 italic">"Excelente calidad y comodidad, mis jornadas son mucho más cómodas."</p>
-          <span class="font-bold">- Dra. Fernández</span>
-        </div>
-        <div class="p-6 border rounded-xl shadow-sm">
-          <p class="mb-4 italic">"La ropa mantiene su forma y color después de muchos lavados."</p>
-          <span class="font-bold">- Enfermero Martínez</span>
-        </div>
-        <div class="p-6 border rounded-xl shadow-sm">
-          <p class="mb-4 italic">"Muy buena atención y productos de alta calidad."</p>
-          <span class="font-bold">- Clínica SaludPlus</span>
-        </div>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <h3 class="font-bold mb-2">Geriatría</h3>
+        <p>Uniformes resistentes y pensados para la atención de mayores.</p>
       </div>
     </div>
   </section>
 
-  <!-- Formulario / Contacto -->
-  <section id="contacto" class="bg-gray-100 py-16">
-    <div class="container mx-auto px-6 max-w-xl">
-      <h2 class="text-3xl font-semibold mb-6 text-center">Contactanos</h2>
-      <form class="bg-white p-8 rounded-xl shadow-lg space-y-4">
-        <input type="text" placeholder="Nombre" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
-        <input type="email" placeholder="Email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
-        <input type="tel" placeholder="Teléfono / WhatsApp" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
-        <textarea placeholder="Mensaje" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
-        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-green-500 text-white font-semibold py-3 rounded-full hover:opacity-90 transition-opacity duration-300">Enviar consulta</button>
-      </form>
+  <!-- MUESTRARIO -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">Muestrario de Modelos</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="valentino.jpeg" alt="Modelo White" class="w-full">
+        <div class="p-6">
+          <h3 class="font-semibold">Modelo White</h3>
+          <p class="text-sm">Clásico y elegante, ideal para uso hospitalario.</p>
+        </div>
+      </div>
+      <!-- Podés duplicar más modelos aquí -->
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="bg-gradient-to-r from-green-500 to-blue-500 text-white py-8 mt-8">
-    <div class="container mx-auto px-6 text-center">
-      <p class="mb-2">📞 +54 9 11 1234 5678 | ✉ contacto@ropamedica.com</p>
-      <p>Síguenos en nuestras redes sociales</p>
-      <div class="flex justify-center space-x-4 mt-2">
-        <a href="#" class="hover:underline">Instagram</a>
-        <a href="#" class="hover:underline">Facebook</a>
+  <!-- TESTIMONIOS -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">Lo que dicen nuestros clientes</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <p>“Excelente calidad y atención. Nuestro equipo luce profesional y cómodo.”</p>
+        <span class="block mt-4 font-semibold">Clínica Salud+</span>
       </div>
-      <p class="mt-4 text-sm">Envíos a todo el país | Garantía de satisfacción</p>
+      <div class="p-6 bg-white bg-opacity-20 rounded-2xl shadow">
+        <p>“Los uniformes con logo bordado reforzaron nuestra imagen corporativa.”</p>
+        <span class="block mt-4 font-semibold">Residencia La Esperanza</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section id="formulario" class="max-w-3xl mx-auto px-6 py-20">
+    <h2 class="text-3xl font-bold text-center mb-8">Solicitá tu Presupuesto</h2>
+    <form class="space-y-6 bg-white bg-opacity-20 p-8 rounded-2xl shadow">
+      <input type="text" placeholder="Nombre completo" class="w-full px-4 py-3 rounded-lg text-gray-800">
+      <input type="text" placeholder="Institución / Empresa" class="w-full px-4 py-3 rounded-lg text-gray-800">
+      <input type="number" placeholder="Cantidad estimada de uniformes" class="w-full px-4 py-3 rounded-lg text-gray-800">
+      <textarea placeholder="Mensaje" rows="4" class="w-full px-4 py-3 rounded-lg text-gray-800"></textarea>
+      <button class="w-full bg-teal-800 text-white font-semibold px-6 py-3 rounded-2xl shadow-lg hover:bg-teal-700 transition">Enviar Solicitud</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 bg-opacity-80 text-gray-400 py-10">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>© 2025 Valentino's Ambos. Todos los derechos reservados.</p>
+      <div class="flex gap-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-white">Instagram</a>
+        <a href="#" class="hover:text-white">Facebook</a>
+        <a href="#" class="hover:text-white">WhatsApp</a>
+      </div>
     </div>
   </footer>
 
